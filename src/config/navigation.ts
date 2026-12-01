@@ -1,6 +1,7 @@
 export type NavItem = { label: string; href: string };
 
 export const mainNav: NavItem[] = [
+  { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Programmes", href: "/programmes" },
   { label: "Institutions", href: "/colleges" },
